@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "749866242841",
+    "project_id": "videojuegojohn",
+    "storage_bucket": "videojuegojohn.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:749866242841:android:28d63d198ca6ccb2a0eb88",
+        "android_client_info": {
+          "package_name": "com.maggie.videojuegojohn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpwZK1UEAOi2Ohw3hs4r9lUdIq6OByRyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
